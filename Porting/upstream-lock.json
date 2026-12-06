@@ -3,13 +3,13 @@
   "packages": [
     {
       "name": "@ai-sdk/perplexity",
-      "reviewedVersion": "5.0.39",
+      "reviewedVersion": "5.0.42",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.perplexity`, `PerplexityLanguageModel`, `PerplexitySonarLanguageModel`, `PerplexityEmbeddingModel`, `PerplexityDecisionModel`, `WeeklyPerplexity20261023Tests.swift`, `PerplexityMistralUpstreamTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.perplexity`, `PerplexityLanguageModel`, `PerplexitySonarLanguageModel`, `PerplexityEmbeddingModel`, `PerplexityDecisionModel`, `WeeklyPerplexity20261023Tests.swift`, `PerplexityMistralUpstreamTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-sM7rXjss6aQDpfe7JmRGDPmgF6CowFUvonhu/I1Z8EXhyYkqsqpOBneOecYMy1fv3B5eINkqmQGwg2JK5uopmw==",
-      "sourceRef": "npm:@ai-sdk/perplexity@5.0.39",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-zjV93WRT6+6tM3pnFVn1lmiUZgiTlybn5jfWXRssjhHSBD10ZgN45p8ZZQfEYVqBnLhHW+wbmNdLxgedGTGHJg==",
+      "sourceRef": "npm:@ai-sdk/perplexity@5.0.42",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
@@ -17,7 +17,7 @@
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ]
 }

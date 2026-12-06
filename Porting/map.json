@@ -24,7 +24,8 @@
       "Sources/SwiftAIPerplexity/PerplexityDecisionModel.swift",
       "Sources/SwiftAIPerplexity/PerplexityEmbeddingModel.swift",
       "Sources/SwiftAIPerplexity/PerplexityModels.swift",
-      "Sources/SwiftAIPerplexity/PerplexityProvider.swift"
+      "Sources/SwiftAIPerplexity/PerplexityProvider.swift",
+      "Sources/SwiftAIPerplexity/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIPerplexityTests/FixtureDownloadTransport.swift",

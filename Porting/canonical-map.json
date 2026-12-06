@@ -24,7 +24,8 @@
       "Packages/swift-ai-perplexity/Sources/SwiftAIPerplexity/PerplexityDecisionModel.swift",
       "Packages/swift-ai-perplexity/Sources/SwiftAIPerplexity/PerplexityEmbeddingModel.swift",
       "Packages/swift-ai-perplexity/Sources/SwiftAIPerplexity/PerplexityModels.swift",
-      "Packages/swift-ai-perplexity/Sources/SwiftAIPerplexity/PerplexityProvider.swift"
+      "Packages/swift-ai-perplexity/Sources/SwiftAIPerplexity/PerplexityProvider.swift",
+      "Packages/swift-ai-perplexity/Sources/SwiftAIPerplexity/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Packages/swift-ai-perplexity/Tests/SwiftAIPerplexityTests/FixtureDownloadTransport.swift",
