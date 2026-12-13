@@ -5,7 +5,7 @@ public func perplexityModelCapabilities(_ modelID: String) -> AIModelCapabilityD
     publishedModelCatalog.description(for: modelID)
 }
 
-// Source: @ai-sdk/perplexity@5.0.42 published model capability lookup.
+// Source: @ai-sdk/perplexity@5.0.47 published model capability lookup.
 private let publishedModelCatalog = try! AIModelCapabilityCatalog(
     provider: "perplexity",
     groupsJSON: #"""
