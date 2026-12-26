@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-perplexity",
-  "version": "1.4.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.4.2",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/perplexity request identity to 5.0.47.",
-      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
+      "id": "weekly-upstream-20261226",
+      "notes": "Refresh decision model capabilities and aliases.",
+      "compatibility": "Existing decision requests continue to accept explicit model IDs. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-perplexity",
   "upstream": [
     {
       "name": "@ai-sdk/perplexity",
-      "reviewedVersion": "5.0.47",
+      "reviewedVersion": "5.0.55",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.perplexity`, `PerplexityLanguageModel`, `PerplexitySonarLanguageModel`, `PerplexityEmbeddingModel`, `PerplexityDecisionModel`, `WeeklyPerplexity20261023Tests.swift`, `PerplexityMistralUpstreamTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-perplexity/Porting/map.json and the package test suite. Matching-release comparison for 5.0.47 to 5.0.55.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-2JU+e2AWhqr0r5oMVO+n4nqLn0B00fh/x3sUHBSxThYNMhmkZWXUJ2xLof6yJBe2kPku8hCRNciy0tv58g1fqw==",
-      "sourceRef": "npm:@ai-sdk/perplexity@5.0.47",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-kCSGl8CC3o8FW3UrSVYSHPwezA6rpnU1/f0BEdhd9dGf1OA3YqiuccQh0tcj9wa2Q/q5rzLl/Az3+SbFF9t6Fw==",
+      "sourceRef": "npm:@ai-sdk/perplexity@5.0.55",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
@@ -40,7 +40,7 @@
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Tree-shakeable Zod imports and type inference preserve the provider schemas and wire behavior. Refresh the @ai-sdk/perplexity request identity to 5.0.47."
+      "contractReview": "Expose the new decision models and aliases in capability lookup and preserve their identifiers in requests."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -79,11 +79,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-perplexity/Sources/SwiftAIPerplexity/PerplexityProvider.swift",
-      "sha256": "c3ee6f154d2a8f2bac60008042d15f70f94a74024f47c8de1ebb98b8948186db"
+      "sha256": "4842eb7fad7159b8781fdc1e02c0a212390020d9dd2b8ac39e64c22391e0d77e"
     },
     {
       "canonicalPath": "Packages/swift-ai-perplexity/Sources/SwiftAIPerplexity/PublishedModelCapabilities.swift",
-      "sha256": "7649f40e1e5e2cdc3e6637b7582d12432715d8c7dcf837b8d65973dd881e6084"
+      "sha256": "34160ed036ed1e1cb155c7d2d42c3bca297bc4f2f64e0e89151e091d149775a9"
     },
     {
       "canonicalPath": "Packages/swift-ai-perplexity/Tests/SwiftAIPerplexityTests/FixtureDownloadTransport.swift",
@@ -99,7 +99,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-perplexity/Tests/SwiftAIPerplexityTests/PerplexitySonarTests.swift",
-      "sha256": "29905f6237a7c92a8529d00d77dada2ad23f0e113576a7691d30e1083b46469c"
+      "sha256": "86e1db898496348fb043091ba74e7fc7a6ae554b39366ec4e48d5f5d2cbe4d75"
     },
     {
       "canonicalPath": "Packages/swift-ai-perplexity/Tests/SwiftAIPerplexityTests/PerplexityStreamingErrorTests.swift",
@@ -123,7 +123,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-perplexity/Tests/SwiftAIPerplexityTests/Weekly20261114GroundingTests.swift",
-      "sha256": "4a9b7ff988d93e7201bdbd386643cf4f162b0968c22d2677fbb149d69c4d97f9"
+      "sha256": "2cd7b9af03e26b3c5847054ea4eb70a99b8293a31ea176d892eca8ea8ddcca83"
     },
     {
       "canonicalPath": "Packages/swift-ai-perplexity/Tests/SwiftAIPerplexityTests/WeeklyPerplexity20261023Tests.swift",

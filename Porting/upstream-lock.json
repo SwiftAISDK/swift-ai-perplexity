@@ -3,13 +3,13 @@
   "packages": [
     {
       "name": "@ai-sdk/perplexity",
-      "reviewedVersion": "5.0.47",
+      "reviewedVersion": "5.0.55",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.perplexity`, `PerplexityLanguageModel`, `PerplexitySonarLanguageModel`, `PerplexityEmbeddingModel`, `PerplexityDecisionModel`, `WeeklyPerplexity20261023Tests.swift`, `PerplexityMistralUpstreamTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-perplexity/Porting/map.json and the package test suite. Matching-release comparison for 5.0.47 to 5.0.55.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-2JU+e2AWhqr0r5oMVO+n4nqLn0B00fh/x3sUHBSxThYNMhmkZWXUJ2xLof6yJBe2kPku8hCRNciy0tv58g1fqw==",
-      "sourceRef": "npm:@ai-sdk/perplexity@5.0.47",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-kCSGl8CC3o8FW3UrSVYSHPwezA6rpnU1/f0BEdhd9dGf1OA3YqiuccQh0tcj9wa2Q/q5rzLl/Az3+SbFF9t6Fw==",
+      "sourceRef": "npm:@ai-sdk/perplexity@5.0.55",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
@@ -17,7 +17,7 @@
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Tree-shakeable Zod imports and type inference preserve the provider schemas and wire behavior. Refresh the @ai-sdk/perplexity request identity to 5.0.47."
+      "contractReview": "Expose the new decision models and aliases in capability lookup and preserve their identifiers in requests."
     }
   ]
 }

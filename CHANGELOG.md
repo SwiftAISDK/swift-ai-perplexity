@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.4.1
+## 1.4.2
 
-- Refresh the @ai-sdk/perplexity request identity to 5.0.47.
-  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.
+- Refresh decision model capabilities and aliases.
+  Compatibility: Existing decision requests continue to accept explicit model IDs. Requires SwiftAI core 2.0.0.

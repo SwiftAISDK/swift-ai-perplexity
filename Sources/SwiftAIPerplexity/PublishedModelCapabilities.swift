@@ -5,7 +5,7 @@ public func perplexityModelCapabilities(_ modelID: String) -> AIModelCapabilityD
     publishedModelCatalog.description(for: modelID)
 }
 
-// Source: @ai-sdk/perplexity@5.0.47 published model capability lookup.
+// Source: @ai-sdk/perplexity@5.0.55 published model capability lookup.
 private let publishedModelCatalog = try! AIModelCapabilityCatalog(
     provider: "perplexity",
     groupsJSON: #"""
@@ -88,64 +88,10 @@ private let publishedModelCatalog = try! AIModelCapabilityCatalog(
         },
         "modelIDs": [
           "fast",
-          "high",
           "low",
           "medium",
+          "high",
           "xhigh"
-        ]
-      },
-      {
-        "endpoints": {
-          "decision": {
-            "capabilities": {
-              "inputs": {
-                "image": true
-              },
-              "maxChoiceOptions": 255,
-              "maxImages": 8,
-              "maxOutputTokens": false,
-              "maxQuestions": 128,
-              "maxScoreLevels": 10,
-              "questionTypes": {
-                "boolean": true,
-                "box": false,
-                "choice": true,
-                "score": true
-              },
-              "reasoning": false,
-              "supportedMediaTypes": [
-                "image/png",
-                "image/jpeg",
-                "image/webp"
-              ],
-              "supportedQuestionTypes": [
-                "choice",
-                "score",
-                "boolean"
-              ]
-            },
-            "operation": "decision",
-            "providerOptions": {
-              "maxStaleness": {
-                "description": "Maximum fetched-page age in seconds.",
-                "support": true
-              },
-              "mode": {
-                "description": "Ground decisions in web search results.",
-                "support": true
-              }
-            }
-          }
-        },
-        "modelIDs": [
-          "perplexity/pplx-decider-flash-latest",
-          "perplexity/pplx-decider-latest",
-          "pplx-decider-flash-latest",
-          "pplx-decider-flash-v1.2",
-          "pplx-decider-latest",
-          "pplx-decider-v1-27b",
-          "pplx-decider-v1.1-27b",
-          "pplx-decider-v1.2"
         ]
       },
       {
@@ -208,6 +154,62 @@ private let publishedModelCatalog = try! AIModelCapabilityCatalog(
         },
         "modelIDs": [
           "pplx-embed-v1-4b"
+        ]
+      },
+      {
+        "endpoints": {
+          "decision": {
+            "capabilities": {
+              "inputs": {
+                "image": true
+              },
+              "maxChoiceOptions": 255,
+              "maxImages": 8,
+              "maxOutputTokens": false,
+              "maxQuestions": 128,
+              "maxScoreLevels": 10,
+              "questionTypes": {
+                "boolean": true,
+                "box": false,
+                "choice": true,
+                "score": true
+              },
+              "reasoning": false,
+              "supportedMediaTypes": [
+                "image/png",
+                "image/jpeg",
+                "image/webp"
+              ],
+              "supportedQuestionTypes": [
+                "choice",
+                "score",
+                "boolean"
+              ]
+            },
+            "operation": "decision",
+            "providerOptions": {
+              "maxStaleness": {
+                "description": "Maximum fetched-page age in seconds.",
+                "support": true
+              },
+              "mode": {
+                "description": "Ground decisions in web search results.",
+                "support": true
+              }
+            }
+          }
+        },
+        "modelIDs": [
+          "pplx-decider-v1.3",
+          "pplx-decider-flash-v1.3",
+          "pplx-decider-v1.2",
+          "pplx-decider-flash-v1.2",
+          "pplx-decider-latest",
+          "pplx-decider-flash-latest",
+          "perplexity/pplx-decider-latest",
+          "perplexity/pplx-decider-flash-latest",
+          "pplx-decider-v1.1-27b",
+          "pplx-decider-v1-27b"
         ]
       }
     ]
